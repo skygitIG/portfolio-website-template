@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<!--
+  Portfolio Website Template by CodeWithSky
+  https://codewithsky.com/templates/
+  Free to use · MIT License · © 2026 CodeWithSky
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projects — Riya Sharma, Frontend Developer</title>
+  <meta name="description" content="Selected web, app and design projects by Riya Sharma, from analytics dashboards to design systems and e-commerce sites.">
+  <meta name="author" content="CodeWithSky">
+  <meta name="generator" content="CodeWithSky Templates">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#f7f8fb" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0b1020" media="(prefers-color-scheme: dark)">
+
+  <!-- Canonical + social links: replace the URLs with your own domain -->
+  <link rel="canonical" href="https://skygitig.github.io/portfolio-website-template/projects.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Riya Sharma — Frontend Developer">
+  <meta property="og:title" content="Projects — Riya Sharma, Frontend Developer">
+  <meta property="og:description" content="Selected web, app and design projects by Riya Sharma, from analytics dashboards to design systems and e-commerce sites.">
+  <meta property="og:url" content="https://skygitig.github.io/portfolio-website-template/projects.html">
+  <meta property="og:image" content="https://skygitig.github.io/portfolio-website-template/assets/img/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Projects — Riya Sharma, Frontend Developer">
+  <meta name="twitter:description" content="Selected web, app and design projects by Riya Sharma, from analytics dashboards to design systems and e-commerce sites.">
+  <meta name="twitter:image" content="https://skygitig.github.io/portfolio-website-template/assets/img/og-image.png">
+
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+
+  <!-- Set the theme before the page paints, so there is no flash of the wrong theme -->
+  <script>
+    (function () {
+      var d = document.documentElement, t = null;
+      try { t = localStorage.getItem('theme'); } catch (e) {}
+      if (t !== 'light' && t !== 'dark') t = window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      d.setAttribute('data-theme', t);
+      d.classList.add('js');
+    })();
+  </script>
+
+  <!-- Fonts: Sora (headings) + Inter (body). Loaded without blocking the page. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Sora:wght@600;700&amp;display=optional" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Sora:wght@600;700&amp;display=optional"></noscript>
+
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">RS</span>
+        <span>Riya Sharma</span>
+      </a>
+
+      <nav class="site-nav" id="site-nav" aria-label="Main">
+        <ul class="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="projects.html" aria-current="page">Projects</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn theme-toggle" type="button" aria-pressed="false" data-theme-toggle>
+          <span class="sr-only">Dark mode</span>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        </button>
+        <button class="icon-btn menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-menu-toggle>
+          <span class="sr-only">Open menu</span>
+          <svg class="icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+          <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6L6 18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-header" aria-labelledby="page-title">
+      <div class="container">
+        <p class="eyebrow">Portfolio</p>
+        <h1 id="page-title">Selected work</h1>
+        <p>A collection of websites, apps and design projects I’ve worked on. Use the filters to browse by type.</p>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top: 0" aria-label="Projects">
+      <div class="container">
+        <div class="filters" role="group" aria-label="Filter projects by type">
+          <button class="filter-btn" type="button" data-filter="all" aria-pressed="true">All</button>
+          <button class="filter-btn" type="button" data-filter="web" aria-pressed="false">Web</button>
+          <button class="filter-btn" type="button" data-filter="app" aria-pressed="false">App</button>
+          <button class="filter-btn" type="button" data-filter="design" aria-pressed="false">Design</button>
+        </div>
+        <p class="filter-count" aria-live="polite" data-filter-count>Showing 9 projects</p>
+
+        <div class="grid grid-3">
+          <article class="card project-card" data-category="web">
+            <div class="project-thumb">
+              <img src="assets/img/project-pulse.svg" alt="Preview of the Pulse Analytics project" width="800" height="500" decoding="async">
+            </div>
+            <div class="project-body">
+              <p class="project-cat">Web</p>
+              <h2>Pulse Analytics</h2>
+              <p>A real-time dashboard that turns raw product data into clear, glanceable charts.</p>
+              <ul class="tag-list" aria-label="Built with">
+                <li>JavaScript</li>
+                <li>CSS Grid</li>
+                <li>Charts</li>
+              </ul>
+              <div class="project-links">
+                <a class="link-arrow" href="#">Live<span class="sr-only"> site of Pulse Analytics</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+                <a class="link-arrow" href="#">Code<span class="sr-only"> of Pulse Analytics</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+              </div>
+            </div>
+          </article>
+          <article class="card project-card" data-category="app">
+            <div class="project-thumb">
+              <img src="assets/img/project-mealmate.svg" alt="Preview of the Mealmate project" width="800" height="500" decoding="async">
+            </div>
+            <div class="project-body">
+              <p class="project-cat">App</p>
+              <h2>Mealmate</h2>
+              <p>A weekly meal planner app with smart shopping lists and offline support.</p>
+              <ul class="tag-list" aria-label="Built with">
+                <li>PWA</li>
+                <li>IndexedDB</li>
+                <li>UX</li>
+              </ul>
+              <div class="project-links">
+                <a class="link-arrow" href="#">Live<span class="sr-only"> site of Mealmate</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+                <a class="link-arrow" href="#">Code<span class="sr-only"> of Mealmate</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+              </div>
+            </div>
+          </article>
+          <article class="card project-card" data-category="design">
+            <div class="project-thumb">
+              <img src="assets/img/project-orbit.svg" alt="Preview of the Orbit Design System project" width="800" height="500" decoding="async">
+            </div>
+            <div class="project-body">
+              <p class="project-cat">Design</p>
+              <h2>Orbit Design System</h2>
+              <p>A themeable component library with 40+ accessible, documented components.</p>
+              <ul class="tag-list" aria-label="Built with">
+                <li>Figma</li>
+                <li>Tokens</li>
+                <li>A11y</li>
+              </ul>
+              <div class="project-links">
+                <a class="link-arrow" href="#">Live<span class="sr-only"> site of Orbit Design System</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+                <a class="link-arrow" href="#">Code<span class="sr-only"> of Orbit Design System</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+              </div>
+            </div>
+          </article>
+          <article class="card project-card reveal" data-category="web">
+            <div class="project-thumb">
+              <img src="assets/img/project-trailhead.svg" alt="Preview of the Trailhead project" width="800" height="500" loading="lazy" decoding="async">
+            </div>
+            <div class="project-body">
+              <p class="project-cat">Web</p>
+              <h2>Trailhead</h2>
+              <p>A trail-finder website with maps, filters and elevation profiles for hikers.</p>
+              <ul class="tag-list" aria-label="Built with">
+                <li>HTML</li>
+                <li>Maps API</li>
+                <li>Responsive</li>
+              </ul>
+              <div class="project-links">
+                <a class="link-arrow" href="#">Live<span class="sr-only"> site of Trailhead</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+                <a class="link-arrow" href="#">Code<span class="sr-only"> of Trailhead</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+              </div>
+            </div>
+          </article>
+          <article class="card project-card reveal" data-category="app">
+            <div class="project-thumb">
+              <img src="assets/img/project-ledgerleaf.svg" alt="Preview of the Ledgerleaf project" width="800" height="500" loading="lazy" decoding="async">
+            </div>
+            <div class="project-body">
+              <p class="project-cat">App</p>
+              <h2>Ledgerleaf</h2>
+              <p>A calm expense tracker that helps freelancers plan taxes and invoices.</p>
+              <ul class="tag-list" aria-label="Built with">
+                <li>JavaScript</li>
+                <li>Charts</li>
+                <li>Local-first</li>
+              </ul>
+              <div class="project-links">
+                <a class="link-arrow" href="#">Live<span class="sr-only"> site of Ledgerleaf</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+                <a class="link-arrow" href="#">Code<span class="sr-only"> of Ledgerleaf</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+              </div>
+            </div>
+          </article>
+          <article class="card project-card reveal" data-category="design">
+            <div class="project-thumb">
+              <img src="assets/img/project-fernleaf.svg" alt="Preview of the Fernleaf Studio project" width="800" height="500" loading="lazy" decoding="async">
+            </div>
+            <div class="project-body">
+              <p class="project-cat">Design</p>
+              <h2>Fernleaf Studio</h2>
+              <p>Brand identity and website design for a small sustainable interior studio.</p>
+              <ul class="tag-list" aria-label="Built with">
+                <li>Branding</li>
+                <li>Web design</li>
+                <li>Type</li>
+              </ul>
+              <div class="project-links">
+                <a class="link-arrow" href="#">Live<span class="sr-only"> site of Fernleaf Studio</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+                <a class="link-arrow" href="#">Code<span class="sr-only"> of Fernleaf Studio</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+              </div>
+            </div>
+          </article>
+          <article class="card project-card reveal" data-category="web">
+            <div class="project-thumb">
+              <img src="assets/img/project-bloom.svg" alt="Preview of the Bloom & Co. project" width="800" height="500" loading="lazy" decoding="async">
+            </div>
+            <div class="project-body">
+              <p class="project-cat">Web</p>
+              <h2>Bloom & Co.</h2>
+              <p>An online flower shop with a fast checkout and same-day delivery slots.</p>
+              <ul class="tag-list" aria-label="Built with">
+                <li>E-commerce</li>
+                <li>CSS</li>
+                <li>Performance</li>
+              </ul>
+              <div class="project-links">
+                <a class="link-arrow" href="#">Live<span class="sr-only"> site of Bloom & Co.</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+                <a class="link-arrow" href="#">Code<span class="sr-only"> of Bloom & Co.</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+              </div>
+            </div>
+          </article>
+          <article class="card project-card reveal" data-category="app">
+            <div class="project-thumb">
+              <img src="assets/img/project-focus.svg" alt="Preview of the Focus Timer project" width="800" height="500" loading="lazy" decoding="async">
+            </div>
+            <div class="project-body">
+              <p class="project-cat">App</p>
+              <h2>Focus Timer</h2>
+              <p>A minimalist Pomodoro timer with gentle sounds and weekly focus reports.</p>
+              <ul class="tag-list" aria-label="Built with">
+                <li>Vanilla JS</li>
+                <li>Web Audio</li>
+                <li>PWA</li>
+              </ul>
+              <div class="project-links">
+                <a class="link-arrow" href="#">Live<span class="sr-only"> site of Focus Timer</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+                <a class="link-arrow" href="#">Code<span class="sr-only"> of Focus Timer</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+              </div>
+            </div>
+          </article>
+          <article class="card project-card reveal" data-category="design">
+            <div class="project-thumb">
+              <img src="assets/img/project-kite.svg" alt="Preview of the Kite Travel project" width="800" height="500" loading="lazy" decoding="async">
+            </div>
+            <div class="project-body">
+              <p class="project-cat">Design</p>
+              <h2>Kite Travel</h2>
+              <p>Landing page concept for a travel start-up, from wireframes to final UI.</p>
+              <ul class="tag-list" aria-label="Built with">
+                <li>UI design</li>
+                <li>Prototyping</li>
+                <li>Illustration</li>
+              </ul>
+              <div class="project-links">
+                <a class="link-arrow" href="#">Live<span class="sr-only"> site of Kite Travel</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+                <a class="link-arrow" href="#">Code<span class="sr-only"> of Kite Travel</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top: 0" aria-labelledby="cta-title">
+      <div class="container">
+        <div class="cta-band reveal">
+          <h2 id="cta-title">Like what you see?</h2>
+          <p>I’d love to hear about your next project — big or small.</p>
+          <a class="btn btn-light" href="contact.html">Get in touch <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <a class="brand" href="index.html">
+          <span class="brand-mark" aria-hidden="true">RS</span>
+          <span>Riya Sharma</span>
+        </a>
+        <p>Frontend developer crafting fast, accessible and friendly websites.</p>
+      </div>
+      <nav aria-label="Footer">
+        <p class="footer-title">Pages</p>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <div>
+        <p class="footer-title">Elsewhere</p>
+        <ul class="social-links">
+          <li><a href="#">GitHub</a></li>
+          <li><a href="#">LinkedIn</a></li>
+          <li><a href="#">Dribbble</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© <span data-year>2026</span> Riya Sharma. All rights reserved.</p>
+      <p class="credit">Template by <a href="https://codewithsky.com/templates/?utm_source=portfolio-template&utm_medium=footer-credit">CodeWithSky</a></p>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
