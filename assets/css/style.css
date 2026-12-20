@@ -423,6 +423,7 @@ ul { margin: 0; padding: 0; }
   overflow: hidden;
 }
 .page-header p { max-width: 620px; color: var(--text-muted); font-size: 1.125rem; margin-bottom: 0; }
+.page-header .badge { font-size: 0.85rem; color: var(--text); }
 .page-header::before,
 .hero::before {
   content: "";
