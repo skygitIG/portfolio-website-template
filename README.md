@@ -175,7 +175,7 @@ Works in all modern browsers (Chrome, Edge, Firefox, Safari) on desktop and mobi
 
 > Free to use for personal and commercial projects. Please keep the small footer credit — it helps CodeWithSky keep making free templates. 🙏
 
-More free templates: **[codewithsky.com/templates](https://codewithsky.com/templates/)** · Instagram: [@skygitig](https://www.instagram.com/skygitig/)
+More free templates: **[codewithsky.com/website-templates](https://codewithsky.com/website-templates/)** · Instagram: [@skygitig](https://www.instagram.com/skygitig/)
 
 ## License
 
